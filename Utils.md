@@ -44,7 +44,7 @@ end
 #### RegisterClientCallback [client]
 ```lua
 RegisterClientCallback(eventName, function)
--- register a client callable event!
+-- register a client callable event from server!
 
 -- Example
 local password = '123'
@@ -62,4 +62,20 @@ end)
 TriggerClientCallback(source, eventName[, any**])
 -- this is a synchronous function!
 
+-- Example
+local vehicleProps = TriggerClientCallback(source, 'vehicle:get:props')
+MySQL.Sync.execute('UPDATE owned_vehicles SET props = @props WHERE plate = @plate', {['@props']=vehicleProps, ['@plate']=vehicleProps.plate})
+```
+
+#### RegisterServerCallback [server]
+```lua
+RegisterServerCallback(eventName, function)
+-- register a callable event from client
+
+-- Example
+RegisterServerCallback('my:cool:event:fromserver', function(gotcha)
+    if gotcha then
+        return 'hey, this is awesome!'
+    end
+end)
 ```
