@@ -1,4 +1,4 @@
-# Client-side
+# Client-side / Server-side
 ## Init
 ```lua
 local ped = Ped(
