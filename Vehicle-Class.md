@@ -1,6 +1,4 @@
-# Vehicle Class
-
-## Client-side
+## Client-side / Server-side
 ### Init
 ```lua
 -- new vehicle
