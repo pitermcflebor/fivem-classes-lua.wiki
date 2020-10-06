@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Introduction)
-* [Classes](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Introduction#Index)
+* [Classes](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Introduction#index)
     * [Vehicle](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Vehicle-Class)
     * [Player](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Player-Class)
     * [Ped](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Ped-Class)
