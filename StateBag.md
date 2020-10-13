@@ -1,6 +1,4 @@
-# StateBag
-
-## Init
+## Init Client-side / Server-side
 ```lua
 local statebag = StateBag(entityId) -- local entity id
 ```
