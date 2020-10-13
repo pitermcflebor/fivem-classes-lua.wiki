@@ -5,3 +5,5 @@
     * [Ped](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Ped-Class)
     * [Coords](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Coords-Class)
     * [Utils](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Utils)
+    * [Marker](https://github.com/pitermcflebor/fivem-classes-lua/wiki/Marker)
+    * [StateBag](https://github.com/pitermcflebor/fivem-classes-lua/wiki/StateBag)
