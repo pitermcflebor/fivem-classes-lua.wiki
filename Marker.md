@@ -50,19 +50,19 @@ Checkpoint types:
 * restart at 256
 45-47-------- Cylinder no arrow or number
 48-51-------- none
-52----------- ring with dollar inside
-53----------- ring with wolf inside
-54----------- ring with ? inside
-55----------- ring with plane inside
-56----------- ring with helicopter inside
-57----------- ring with boat inside
-58----------- ring with car inside
-59----------- ring with motorbike inside
-60----------- ring with bike inside
-61----------- ring with truck inside
-62----------- ring with parachute inside
-63----------- ring with jetpack inside
-64----------- ring with hurricane? inside
+54----------- ring with dollar inside
+55----------- ring with wolf inside
+56----------- ring with ? inside
+57----------- ring with plane inside
+58----------- ring with helicopter inside
+59----------- ring with boat inside
+60----------- ring with car inside
+61----------- ring with motorbike inside
+62----------- ring with bike inside
+63----------- ring with truck inside
+64----------- ring with parachute inside
+65----------- ring with jetpack inside
+66----------- ring with hurricane? inside
 
 ]]
 ```
